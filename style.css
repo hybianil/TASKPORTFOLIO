@@ -1,0 +1,354 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 105%;
+}
+#container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  background-color: #121212;
+  margin-top: 0%;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+}
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #121212;
+  letter-spacing: 1px;
+}
+
+.list-item {
+  list-style: none;
+  display: inline;
+  margin: 0px 20px;
+  width: 20%;
+}
+.links {
+  text-decoration: none;
+  font-weight: 800;
+  color: rgb(16, 13, 46);
+}
+
+.links:hover {
+  text-decoration: underline;
+  color: rgb(5, 179, 236);
+}
+.home-content {
+  margin: 13% 0px 0px 8%;
+}
+#username {
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-family: "Cinzel", serif;
+  color: aliceblue;
+}
+#user-details {
+  font-family: "Marcellus", serif;
+  line-height: 1.2;
+  color: aliceblue;
+}
+#download {
+  text-decoration: none;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  margin-top: 30px;
+  border-radius: 10px;
+  display: inline-block;
+}
+.home-img {
+  width: 20%;
+  height: 30%;
+  position: absolute;
+  right: 40px;
+  bottom: 0px;
+  margin-bottom: 250px;
+  margin-right: 100px;
+}
+.circle {
+  width: 300px;
+  height: 360px;
+  border-radius: 150%;
+  object-fit: cover;
+}
+#about {
+  margin: 20% 5% 0% 5%;
+  background-color: #121212;
+  font-family: "Marcellus", serif;
+}
+.sectionHead {
+  text-align: center;
+  color: white;
+}
+.MainHead {
+  font-size: 30px;
+  color: whitesmoke;
+}
+.subhead {
+  font-size: 20px;
+  color: rgb(236, 10, 10);
+}
+.aboutbody {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  color: whitesmoke;
+  margin-right: 100px;
+  font-family: "Marcellus", serif;
+  /* background-color:   rgb(18, 159, 177); */
+  margin-left: 100px;
+}
+.img1 {
+  width: 100%;
+  margin-left: px;
+  margin-top: 50px;
+}
+.aboutcontent {
+  font-size: 20px;
+  text-align: justify;
+  margin-left: 100px;
+}
+.information {
+  margin: 1.3rem;
+}
+.infox {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+.infox > span {
+  margin-left: 1rem;
+}
+#skill {
+  margin: 10% 5% 0px 5%;
+  background-color: #121212;
+  text-align: center;
+}
+
+.skillcontent {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 2rem;
+  margin-top: 80px;
+  margin-left: 100px;
+  color: whitesmoke;
+}
+.bars {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  padding: 1rem 50px;
+  margin-bottom: 30px;
+}
+.barHead,
+.barpercent {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+.baseBar {
+  width: 100%;
+  height: 0.5rem;
+  background-color: black;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 0px;
+}
+.portBar {
+  background-color: rgb(240, 239, 247);
+  width: 92%;
+}
+.landBar {
+  background-color: rgb(248, 248, 249);
+  width: 80%;
+}
+.editBar {
+  background-color: rgb(224, 221, 238);
+  width: 88%;
+}
+.wildBar {
+  background-color: rgb(255, 255, 255);
+  width: 75%;
+}
+
+#contact {
+  margin: 8% 8% 0px 8%;
+  text-align: center;
+}
+.iconcollection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5%;
+}
+.icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0px 10px;
+}
+.brands {
+  color: black;
+  font-size: 2rem;
+}
+.icon:hover {
+  background-image: linear-gradient(to bottom right, blue, green, yellow);
+}
+.icon:hover .brands {
+  color: aliceblue;
+  /* animation */
+  animation: rotate 3s;
+}
+@keyframes rotate {
+  0% {
+    transform: rotate(30deg);
+  }
+  20% {
+    transform: rotate(-30deg);
+  }
+  40% {
+    transform: rotate(30deg);
+  }
+  60% {
+    transform: rotate(-30deg);
+  }
+  80% {
+    transform: rotate(30deg);
+  }
+  100% {
+    transform: rotate(-30deg);
+  }
+}
+footer {
+  margin-top: 8%;
+  background-color: #121212;
+  padding-bottom: 8%;
+}
+
+#copyright {
+  text-align: center;
+  font-weight: 600;
+  padding: 2%;
+  color: whitesmoke;
+}
+.upArrow {
+  margin: -40px 20px 20px 0px;
+  float: right;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  border-radius: 20px;
+}
+::-webkit-scrollbar {
+  background-color: rgb(237, 234, 229);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgb(18, 159, 177);
+  border-radius: 10px;
+}
+/* =================== */
+/* Responsive Media Queries */
+/* =================== */
+
+/* Small Devices (Mobiles) - up to 576px */
+@media (max-width: 576px) {
+  #username {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  #user-details {
+    font-size: 14px;
+    padding: 0 10px;
+    text-align: center;
+  }
+
+  .home-content,
+  .aboutcontent {
+    text-align: center;
+  }
+
+  .skillImage img {
+    width: 90%;
+    margin-top: 20px;
+  }
+
+  .progressBars {
+    padding: 10px;
+  }
+
+  .iconcollection {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navbar-brand,
+  .nav-link {
+    font-size: 16px;
+  }
+
+  footer p {
+    font-size: 14px;
+  }
+}
+
+/* Medium Devices (Tablets) - 577px to 768px */
+@media (min-width: 577px) and (max-width: 768px) {
+  #username {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  #user-details {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .aboutcontent {
+    text-align: center;
+  }
+
+  .progressBars {
+    padding: 20px;
+  }
+
+  .iconcollection {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Large Devices (Desktops) - 769px and above */
+@media (min-width: 769px) {
+  #username {
+    font-size: 36px;
+  }
+
+  #user-details {
+    font-size: 18px;
+  }
+
+  .iconcollection {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+}
